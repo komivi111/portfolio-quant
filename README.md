@@ -17,3 +17,7 @@ GARCH ou gradient boosting ? Sur les mêmes mois de test, le classement change s
 ## [Régression logistique en NumPy](04-logistique/)
 
 Un gradient peut être mal codé même si le modèle produit des prédictions plausibles. Une différence finie permet ici de vérifier chaque dérivée avant d’examiner la convergence. [Suivre le calcul](04-logistique/analyse.ipynb)
+
+## [Assistant documentaire](05-assistant-ia/)
+
+Retrouver une formule ou un résultat dans les notes du portfolio à partir d’une question en français. Le moteur classe les passages, cite leur emplacement et peut s’abstenir. [Essayer l’assistant](05-assistant-ia/README.md)
