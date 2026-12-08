@@ -1,0 +1,13 @@
+question;source
+Quelle est la valeur européenne de référence obtenue par le modèle ?;01-options/README.md#L15
+Comment sont vérifiées les dérivées analytiques des options ?;01-options/README.md#L12
+Quel est le recul maximal du portefeuille régularisé ?;02-markowitz/README.md#L13
+À combien s'élève le coût par unité de rotation ?;02-markowitz/README.md#L10
+Quel modèle arrive premier en QLIKE ?;03-volatilite/README.md#L13
+Comment le seuil empirique du test ADF est-il simulé ?;03-volatilite/README.md#L10
+Quelle est l’exactitude de la régression sur les exemples de test ?;04-logistique/README.md#L13
+Comment vérifie-t-on le gradient par différence centrée ?;04-logistique/README.md#L10
+Comment fonctionne le classement BM25 ?;05-assistant-ia/README.md#L20
+Quelle est la capitale du Pérou ?;
+Comment accorder une guitare acoustique ?;
+Quand fleurissent les tulipes ?;

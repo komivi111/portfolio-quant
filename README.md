@@ -21,3 +21,7 @@ Un gradient peut être mal codé même si le modèle produit des prédictions pl
 ## [Assistant documentaire](05-assistant-ia/)
 
 Retrouver une formule ou un résultat dans les notes du portfolio à partir d’une question en français. Le moteur classe les passages, cite leur emplacement et peut s’abstenir. [Essayer l’assistant](05-assistant-ia/README.md)
+
+## [Assistant documentaire intelligent (RAG)](06-assistant-rag/)
+
+Comment produire une réponse en français à partir de passages vérifiables ? Un moteur de recherche sélectionne le contexte, un modèle local rédige la réponse et le programme contrôle chaque citation. [Tester le RAG](06-assistant-rag/README.md)
